@@ -2,9 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.0.12 · Windows x64 · 7.92 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.0.12/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.0.12/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.0.13 · Windows x64 · 7.92 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.0.13/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.0.13/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**电影镜头下也能看歌名、切歌了。** 老玩家更新管理器后，请退出游戏，在「游戏环境」里为常用的环境点「更新插件」。已装 1.0.11 电影镜头测试版插件的玩家无需重复更新。
+**1.0.13 重新整理了从首次发布至今的全部更新记录。** 「版本与更新」中的更新历史仍然默认收起。
 
 **VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。
 
@@ -50,7 +50,7 @@ LMB 0.6.0 请解压到新目录，不要复制旧着色器缓存。可在「游�
 
 从 1.0.3 起，已从网盘下载新版的玩家也可点「从文件更新」，选择下载的 EXE。管理器会验证文件，自动替换并重新打开。更新管理器不用重新下载指南或音乐组件。
 
-1.0.12 起，点击管理器右上角「公告 → 刷新」查看最新消息。也可以开启「启动时获取公告」，未读数量会显示在铃铛旁边。
+1.0.12 起，点击管理器右上角「公告 → 刷新」查看最新消息。也可以开启「启动时获取公告」，未读数量会显示在铃铛旁边。1.0.13 起，打开公告窗口后，列表中的公告会自动标为已读。
 
 ## 常见问题
 
