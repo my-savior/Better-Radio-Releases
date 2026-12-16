@@ -2,9 +2,11 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.0.8 · Windows x64 · 5.27 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.0.8/Better-Radio.exe)**　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.0.12 · Windows x64 · 7.92 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.0.12/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.0.12/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。其他运行器无需重装电台。
+**电影镜头下也能看歌名、切歌了。** 老玩家更新管理器后，请退出游戏，在「游戏环境」里为常用的环境点「更新插件」。已装 1.0.11 电影镜头测试版插件的玩家无需重复更新。
+
+**VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。
 
 只需下载 `Better-Radio.exe`。已安装的玩家请看[怎样更新](#怎样更新)。
 
@@ -31,9 +33,9 @@
 
 | 运行器 | 本版识别的版本 |
 | --- | --- |
-| Vodka | 0.7.0 至 0.7.5 |
-| LarpCity | 1.3.1，NVIDIA、AMD、Intel Arc |
-| Larp More Better（LMB） | 0.6.0（通用版、Zen 5，待实机验证）、0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
+| Vodka | 0.7.0 至 0.7.6 |
+| LarpCity | 1.3.1，NVIDIA、AMD、Intel Arc，含 AMD rc.3 UPDATE（仅测试） |
+| Larp More Better（LMB） | 0.6.0（两次发行，通用版、Zen 5，待实机验证）、0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
 | Jaxe AMD | 2026.12.15.1 至 2026.12.15.3，测试支持。请在原装启动器的 System 页开启 Mods |
 | VIctory Bogdy（仅测试） | 2.4.0 Windows x64 v3。选择解压后的 `Bogdy_2.4` 或含 `victory-amd.exe` 的 `v2.4.0` 目录，无需改名。菜单默认使用 F2，可在环境卡片改用 F8，面板按键由所有环境共用。 |
 
@@ -47,6 +49,8 @@ LMB 0.6.0 请解压到新目录，不要复制旧着色器缓存。可在「游�
 2. **再看「游戏环境」。** 如果某个环境显示「更新插件」，请退出游戏后点它。没有提示就不用重装。原有账号和偏好会保留。
 
 从 1.0.3 起，已从网盘下载新版的玩家也可点「从文件更新」，选择下载的 EXE。管理器会验证文件，自动替换并重新打开。更新管理器不用重新下载指南或音乐组件。
+
+1.0.12 起，点击管理器右上角「公告 → 刷新」查看最新消息。也可以开启「启动时获取公告」，未读数量会显示在铃铛旁边。
 
 ## 常见问题
 
