@@ -2,7 +2,7 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.0.5 · Windows x64 · 4.51 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.0.5/Better-Radio.exe)**　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.0.8 · Windows x64 · 5.27 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.0.8/Better-Radio.exe)**　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
 **VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。其他运行器无需重装电台。
 
@@ -33,9 +33,11 @@
 | --- | --- |
 | Vodka | 0.7.0 至 0.7.5 |
 | LarpCity | 1.3.1，NVIDIA、AMD、Intel Arc |
-| Larp More Better（LMB） | 0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
+| Larp More Better（LMB） | 0.6.0（通用版、Zen 5，待实机验证）、0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
 | Jaxe AMD | 2026.12.15.1 至 2026.12.15.3，测试支持。请在原装启动器的 System 页开启 Mods |
-| VIctory Bogdy（仅测试） | 2.4.0 Windows x64 v3。需核对原始 ZIP。菜单默认使用 F2，可在环境卡片改用 F8，面板按键由所有环境共用。 |
+| VIctory Bogdy（仅测试） | 2.4.0 Windows x64 v3。选择解压后的 `Bogdy_2.4` 或含 `victory-amd.exe` 的 `v2.4.0` 目录，无需改名。菜单默认使用 F2，可在环境卡片改用 F8，面板按键由所有环境共用。 |
+
+LMB 0.6.0 请解压到新目录，不要复制旧着色器缓存。可在「游戏环境 → 批量移除」清理旧目录的关联，已安装的电台和游戏文件都会保留。
 
 不同显卡和手柄的实测覆盖有所不同，Jaxe 仍待 AMD 玩家实测。遇到「版本待核对」时请保留原文件，并反馈运行器版本。
 
