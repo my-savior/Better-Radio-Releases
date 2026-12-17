@@ -2,9 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.1.3 · Windows x64 · 14.73 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.3/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.3/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.1.4 · Windows x64 · 14.73 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.4/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.4/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**1.1.3 让「更新插件」提示条更醒目。** 如果运行器显示「版本待核对」，可以先在左下角「版本与更新」里检查管理器更新。启动时默认每天最多自动检查一次，可随时关闭。
+**1.1.4 会在更新后自动复查未识别的游戏环境。** 管理器更新后会自动重新打开。若复查后仍提示未识别，请重启管理器。启动时默认每天最多自动检查一次更新，可随时关闭。
 
 **VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。
 
