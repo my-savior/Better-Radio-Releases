@@ -2,7 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.1.5 · Windows x64 · 15.11 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.5/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.5/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.1.6 · Windows x64 · 15.12 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.6/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.6/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+
+**1.1.6 新增「问题反馈」。** 点击管理器右上角「问题反馈」，就能提交问题或建议。联系方式选填。从 1.1.5 升级只需更新管理器。
 
 **1.1.5 新增 Vodka 性能增强版 0.7.6 和 0.7.7 支持（仅测试）。** 在「游戏环境」里重新扫描，或选择含 `移植启动器.exe` 的外层文件夹。已关联 `XDGAME\VODKA` 的玩家无需重复添加。
 
@@ -70,7 +72,7 @@ LMB 0.6.3 建议解压到新目录，添加新目录后点「安装」，不要�
 
 **遇到问题如何反馈？**
 
-联系作者 [@wish_u_w](https://space.bilibili.com/20547040)，说明运行器版本、操作设备和出现问题的步骤。需要时可从「卸载与诊断」导出诊断报告，发送前请自行检查。请勿分享密码、验证码或原始账号数据。
+点击管理器右上角「问题反馈」，选择类别，写下运行器版本、操作步骤和遇到的提示。需要回复时，可以留下 QQ、微信或邮箱。管理器无法打开时，也可以联系作者 [@wish_u_w](https://space.bilibili.com/20547040)。需要时可从「卸载与诊断」导出诊断报告，发送前请自行检查。请勿分享密码、验证码或原始账号数据。
 
 ## 致谢
 
