@@ -2,9 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.1.0 · Windows x64 · 11.53 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.0/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.0/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.1.1 · Windows x64 · 14.35 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.1/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.1/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**1.1.0 加入滚动歌词。** 默认按 `F2`，到「设置 → 歌词」调字体、字号和位置。老用户更新管理器后，打开「游戏环境」，点一次 **「更新插件」** 就能一起更新所有已安装且支持的环境。
+**1.1.1 可以分别隐藏歌名和歌词。** 默认按 `F2`，到「设置 → 歌词」调字体、字号和位置。老用户更新管理器后，打开「游戏环境」，点一次 **「更新插件」** 就能一起更新所有已安装且支持的环境。
 
 **VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。
 
@@ -24,7 +24,7 @@
 
 - **切歌、暂停、调音量**　打开电台栏并选中网易云音乐，按屏幕提示操作。键盘和手柄的电台栏按键都能改，提示会跟着变化。
 - **选歌、换歌单**　默认按 `F2` 打开音乐面板。在播放队列里点歌，或点左侧「选择歌单」。手柄组合键可在「设置 → 面板与提示」里设置。
-- **看歌词**　在「设置 → 歌词」里选择静态或滚动，可以只看歌名、只看歌词，也可以一起显示。有译文时会显示双语。调整样式、位置和时间偏移时，右侧会实时预览。
+- **看歌词**　在「设置 → 歌词」里选择静态或滚动，勾选「隐藏歌名」或「隐藏歌词」即可隐藏对应内容。两项都勾选就关闭右侧显示。手动调整歌名高度后，点「跟随歌词」可恢复固定间距。有译文时会显示双语。调整样式、位置和时间偏移时，右侧会实时预览。
 - **调整歌曲信息**　在面板设置里调整左侧封面的位置、大小和切歌提示。新安装默认只在手动切歌时提示，也可在「歌词」页打开「左侧歌曲信息常显」。
 - **切回来接着听**　在管理器「设置」中关闭「切台后继续播放」，切台或关台时音乐会暂停。打开这项设置，歌单会在后台静默播放。
 
