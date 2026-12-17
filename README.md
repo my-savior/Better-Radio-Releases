@@ -71,4 +71,18 @@ LMB 0.6.3 建议解压到新目录，添加新目录后点「安装」，不要�
 
 联系作者 [@wish_u_w](https://space.bilibili.com/20547040)，说明运行器版本、操作设备和出现问题的步骤。需要时可从「卸载与诊断」导出诊断报告，发送前请自行检查。请勿分享密码、验证码或原始账号数据。
 
+## 致谢
+
+- [朔方](https://github.com/liusihang/Veyra-LocalizationPlus) — 双语歌词设计灵感
+- [c4k3ss](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — 自定义电台技术参考
+- [xw66](https://github.com/xw66/Cloud-Music-overlay-for-Forza-Horizon) — 歌曲封面 HUD 设计参考
+- [fxceless](https://github.com/fxceless/bbc-mods) — 游戏内菜单与交互参考
+
+### 开源组件与字体
+
+- **开源组件**　[Electron](https://github.com/electron/electron)、[SDL](https://github.com/libsdl-org/SDL)
+- **字体**　[思源黑体 SC](https://github.com/adobe-fonts/source-han-sans)（Adobe）、[Roboto Condensed](https://github.com/googlefonts/roboto-3-classic)（The Roboto Project Authors）
+
+---
+
 本仓库用于发布 Better Radio。安装包不含游戏、运行器或音乐文件。播放需要联网，可听内容以网易云音乐账号的实际权限为准。
