@@ -2,9 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.1.4 · Windows x64 · 14.73 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.4/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.4/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.1.5 · Windows x64 · 15.11 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.5/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.5/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**1.1.4 会在更新后自动复查未识别的游戏环境。** 管理器更新后会自动重新打开。若复查后仍提示未识别，请重启管理器。启动时默认每天最多自动检查一次更新，可随时关闭。
+**1.1.5 新增 Vodka 性能增强版 0.7.6 和 0.7.7 支持（仅测试）。** 在「游戏环境」里重新扫描，或选择含 `移植启动器.exe` 的外层文件夹。已关联 `XDGAME\VODKA` 的玩家无需重复添加。
 
 **VIctory Bogdy 仅测试。** [查看测试说明和反馈](https://github.com/weiyechen923/Better-Radio-Releases/issues/1)。
 
@@ -34,7 +34,8 @@
 
 | 运行器 | 本版识别的版本 |
 | --- | --- |
-| Vodka | 0.7.0 至 0.7.7 |
+| Vodka 原版 | 0.7.0 至 0.7.7 |
+| Vodka 性能增强版（仅测试） | 0.7.6、0.7.7，使用配套的移植启动器和内核，游戏内表现待验证 |
 | LarpCity | 1.3.1，NVIDIA、AMD、Intel Arc，含 AMD rc.3 UPDATE。新增 1.4 rc.2（AMD、Intel Arc、NVIDIA 的 FULL 和 UPDATE，仅测试） |
 | Larp More Better（LMB） | 0.6.3 和 0.6.0（通用版、Zen 5，待实机验证）、0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
 | Jaxe AMD | 2026.12.15.1 至 2026.12.15.3、2026.12.16.1、2026.12.17.1，测试支持。请在原装启动器的 System 页开启 Mods |
