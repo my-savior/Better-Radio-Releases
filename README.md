@@ -2,7 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.1.6 · Windows x64 · 15.12 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.6/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.6/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.1.9 · Windows x64 · 15.50 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.1.9/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.1.9/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+
+**1.1.9 适配魔改增强版 Vodka 0.7.7。** 支持 pro077-lmb2 发行包。
 
 **1.1.6 新增「问题反馈」。** 点击管理器右上角「问题反馈」，就能提交问题或建议。联系方式选填。从 1.1.5 升级只需更新管理器。
 
@@ -37,6 +39,7 @@
 | 运行器 | 本版识别的版本 |
 | --- | --- |
 | Vodka 原版 | 0.7.0 至 0.7.7 |
+| Vodka 魔改增强版 | 0.7.7（pro077-lmb2），使用配套的启动器和内核 |
 | Vodka 性能增强版（仅测试） | 0.7.6、0.7.7，使用配套的移植启动器和内核，游戏内表现待验证 |
 | LarpCity | 1.3.1，NVIDIA、AMD、Intel Arc，含 AMD rc.3 UPDATE。新增 1.4 rc.2（AMD、Intel Arc、NVIDIA 的 FULL 和 UPDATE，仅测试） |
 | Larp More Better（LMB） | 0.6.3 和 0.6.0（通用版、Zen 5，待实机验证）、0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
