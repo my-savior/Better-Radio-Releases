@@ -2,9 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.2.1 · Windows x64 · 15.14 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.1/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.1/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.2.2 · Windows x64 · 15.15 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.2/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.2/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**1.2.1 新增兼容性检测，推荐更新。** 之前提示「版本不支持」的玩家，请更新后在「游戏环境」重新检查。部分汉化版、整合版或新版运行器也可以尝试安装。[查看检测步骤](#兼容性检测)
+**1.2.2 改进了 LMB 的实验性安装。** 如果安装后找不到网易云电台，或选台后没有声音，请先更新管理器，再看[检测步骤](#兼容性检测)。
 
 在「设置 → 维护 → 存储管理」可查看各项空间占用、文件位置和卸载说明。
 
@@ -49,6 +49,7 @@
 | Vodka 性能增强版（仅测试） | 0.7.6、0.7.7，使用配套的移植启动器和内核，游戏内表现待验证 |
 | LarpCity | 1.3.1，NVIDIA、AMD、Intel Arc，含 AMD rc.3 UPDATE。新增 1.4 rc.2（AMD、Intel Arc、NVIDIA 的 FULL 和 UPDATE，仅测试） |
 | Larp More Better（LMB） | 0.6.3 和 0.6.0（通用版、Zen 5，待实机验证）、0.5.0、0.5.1，以及 0.5.2 Hotfix 和 0.5.3 的实验版 |
+| LMB（实验性安装） | 0.7.0 中文修复版已在游戏内短测。其他汉化版、整合版和新版本请在「游戏环境」单独检测 |
 | Jaxe AMD | 2026.12.15.1 至 2026.12.15.3、2026.12.16.1、2026.12.17.1，测试支持。请在原装启动器的 System 页开启 Mods |
 | VIctory Bogdy（仅测试） | 2.5.0 和 2.4.0。选择启动器目录或含 `victory-amd.exe` 的对应版本目录，无需改名。菜单默认使用 F2，可在环境卡片改用 F8，面板按键由所有环境共用。 |
 
@@ -66,14 +67,20 @@ LMB 0.6.3 建议解压到新目录，添加新目录后点「安装」，不要�
 
 部分环境暂时无法安装。请保留原文件，反馈时注明版本和管理器的提示。日常玩游戏仍使用自己的启动器。
 
+**LMB 使用提示**
+
+- 请选择 `larp-launcher.exe` 所在的文件夹，按平时的方式启动。不同改版即使版本号相同，检测结果也可能不同。
+- 用旧版实验插件找不到电台或选台无声时，请关闭游戏和启动器，在「游戏环境」只卸载该目录的电台，再按提示检测或试装。正常使用的环境无需重装。
+- 如果看到两个 VCRR，请选**网易云图标**。原版台仍可用。部分版本的电台栏可能不显示歌名和歌手，可按 F2 查看。
+
 ## 怎样更新
 
 1. **先更新管理器。** 用 1.0.0 至 1.0.2 的玩家请退出旧管理器，将下载的 EXE 改成原来的文件名（通常是 `Better Radio.exe`），放回原目录覆盖。以后可直接在左下角「版本与更新」点「立即更新」。
-2. **再看「游戏环境」。** 如果出现「更新电台插件」，请退出游戏后按提示更新。没有提示时无需操作。账号、歌单和偏好会保留。
+2. **再看「游戏环境」。** 如果出现「更新电台插件」，请退出游戏后按提示更新。旧版实验插件无法使用时，按上面的 LMB 使用提示操作。账号、歌单和偏好会保留。
 
 从 1.0.3 起，已从网盘下载新版的玩家也可点「从文件更新」，选择下载的 EXE。管理器会验证文件，自动替换并重新打开。更新管理器不用重新下载指南或音乐组件。
 
-1.2.1 起，启动管理器时自动获取公告。未读公告默认会弹出，点右上角「公告」可回看或手动刷新。关闭「自动弹出新公告」后，铃铛旁仍会显示未读数。
+1.2.1 起，启动管理器时自动获取公告。支持公告的版本共用一份公告列表。1.2.2 起，列表默认只显示标题，点开正文后才算已读。点右上角「公告」可回看或手动刷新。关闭「自动弹出新公告」后，铃铛旁仍会显示未读数。
 
 ## 常见问题
 
