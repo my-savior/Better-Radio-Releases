@@ -2,7 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.2.3 · Windows x64 · 15.15 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.3/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.3/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.2.4 · Windows x64 · 15.17 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.4/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.4/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+
+**1.2.4 新增常驻更新条和旧插件重新安装。** 启动器更新后，如果提示检测到旧版电台，可在「游戏环境」点「重新安装」。使用 Vodka 时，请核对「VODKA 核心」所在目录。无需删除整个 mods 文件夹。
 
 **1.2.2 改进了 LMB 的实验性安装。** 如果安装后找不到网易云电台，或选台后没有声音，请先更新管理器，再看[检测步骤](#兼容性检测)。
 
