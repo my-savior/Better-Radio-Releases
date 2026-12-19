@@ -2,7 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.2.4 · Windows x64 · 15.17 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.4/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.4/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.2.5 · Windows x64 · 15.18 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.5/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.5/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+
+**1.2.5 修复部分实验安装找不到游玩记录的问题。** 安装失败或进游戏后找不到电台时，在「游戏环境」找到对应目录，点「反馈问题」，就能附带安装和启动诊断。无需重装电台。
 
 **1.2.4 新增常驻更新条和旧插件重新安装。** 启动器更新后，如果提示检测到旧版电台，可在「游戏环境」点「重新安装」。使用 Vodka 时，请核对「VODKA 核心」所在目录。无需删除整个 mods 文件夹。
 
@@ -106,7 +108,7 @@ LMB 0.6.3 建议解压到新目录，添加新目录后点「安装」，不要�
 
 **遇到问题如何反馈？**
 
-点击管理器右上角「问题反馈」，描述遇到的问题。可开启「附带诊断日志」，按启动器和时间选择一次游玩记录。管理器会自动打包该局可匹配的脱敏日志，随反馈发送。日志已被覆盖时，部分记录可能不完整。需要回复时，可以留下 QQ、微信或邮箱。管理器无法打开时，也可以联系作者 [@wish_u_w](https://space.bilibili.com/20547040)。需要时可从「卸载与诊断」导出诊断报告，发送前请自行检查。请勿分享密码、验证码或原始账号数据。
+点击管理器右上角「问题反馈」，描述遇到的问题。「附带诊断日志」默认开启。请核对所选的游戏环境和时间。管理器在本机整理脱敏诊断，点击「提交反馈」后才发送。详情见「隐私说明」。日志已被覆盖时，部分记录可能不完整。需要回复时，可以留下 QQ、微信或邮箱。管理器无法打开时，也可以联系作者 [@wish_u_w](https://space.bilibili.com/20547040)。需要时可从「卸载与诊断」导出诊断报告，发送前请自行检查。请勿分享密码、验证码或原始账号数据。
 
 ## 致谢
 
