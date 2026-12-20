@@ -2,9 +2,9 @@
 
 在 GTA VI 的电台栏里选择 **网易云音乐**，就能听自己的歌单。喜欢的原版电台也还在。
 
-**[下载 Better Radio 1.2.9 · Windows x64 · 15.31 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.9/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.9/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
+**[下载 Better Radio 1.2.10 · Windows x64 · 15.32 MiB](https://github.com/weiyechen923/Better-Radio-Releases/releases/download/v1.2.10/Better-Radio.exe)**　·　[国内下载](https://better-radio-1554973820.cos.ap-chengdu.myqcloud.com/releases/1.2.10/Better-Radio.exe)　·　[一页使用指南](docs/Better-Radio-Guide.pdf)　·　[发行说明](https://github.com/weiyechen923/Better-Radio-Releases/releases/latest)　·　作者 [@wish_u_w](https://space.bilibili.com/20547040)
 
-**最新版本 1.2.9 · 在收件箱继续反馈对话**
+**最新版本 1.2.10 · 反馈时可选择上传完整日志**
 
 **1.2.5 修复部分实验安装找不到游玩记录的问题。** 安装失败或进游戏后找不到电台时，在「游戏环境」找到对应目录，点「反馈问题」，就能附带安装和启动诊断。无需重装电台。
 
