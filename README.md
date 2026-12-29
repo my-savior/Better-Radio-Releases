@@ -2,14 +2,16 @@
 
 把你的网易云音乐歌单带进 GTA VI。上车，打开电台轮盘，选中 **Better Radio**，就能听自己的歌。它有独立的电台位置，原版电台照常保留。
 
-**2.0.0 · Windows x64**　｜　[Launcher VI 创意工坊](https://vi.ramirinko.top/workshop/)　·　[使用指南](docs/guide-2.0.md)　·　[适配版本](docs/compatibility.md)　·　[项目致谢](CREDITS.md)
+**Windows x64**　｜　[Launcher VI 创意工坊](https://vi.ramirinko.top/workshop/)　·　[使用指南](docs/guide-2.0.md)　·　[适配版本](docs/compatibility.md)　·　[项目致谢](CREDITS.md)
+
+[**2.x 管理器下载 · 2.0.12**](https://github.com/my-savior/Better-Radio-Releases/releases/tag/v2.0.12)　·　[1.x 保留版 · 1.2.13](https://github.com/my-savior/Better-Radio-Releases/releases/tag/v1.2.13)　·　[公开源码](source/README.zh-CN.md)　·　[Source & tests](source/README.md)
 
 ## 第一次使用
 
 | 你在用什么 | 怎样安装 |
 | --- | --- |
 | [Launcher VI](https://vi.ramirinko.top/?lang=zh-CN) | 在 Windows 版启动器的「创意工坊」里搜索 **Better Radio · 网易云音乐电台**，选择游戏版本并安装。无需另装管理器。 |
-| 独立管理器 | 完整解压 2.0.0 管理器安装包，打开 `Better-Radio.exe`，在「游戏环境」添加游戏文件夹，点击「安装电台」。 |
+| 独立管理器 | 在上方 2.x 发行页下载并打开 `Better-Radio.exe`，在「游戏环境」添加游戏文件夹，点击「安装电台」。 |
 
 同一个游戏目录选一种安装方式即可。支持 **Vodka、Larp More Better（LMB）和 LarpCity**，具体版本见[兼容性列表](docs/compatibility.md)。
 
@@ -27,6 +29,14 @@
 - **安装更简单。** 2.0 改用原生音乐服务和 WPF 界面，省去了旧版 Electron 播放器的单独下载，也无需安装网易云音乐桌面客户端。
 
 [设置手柄和快捷键](docs/guide-2.0.md#快捷键与手柄)　·　[搭配歌词与 HUD](docs/guide-2.0.md#歌词与-hud)　·　[常见问题](docs/guide-2.0.md#常见问题)
+
+## 开源协作
+
+模组作者可以查看 [VISE 启动逻辑](source/startup/order.rs)、[手机应用共存测试](source/tests/coexistence.py)和[原生轮盘测试](source/wheel/fixture.cpp)。这些测试使用模拟数据，无需安装游戏或登录音乐账号。
+
+[AGPL-3.0-only](source/LICENSE) 适用于 `source/` 里的兼容代码和文档。这个目录只包含项目的一部分。各项来源与授权范围见[源码说明](source/NOTICE.md)。
+
+For mod authors, see the [VISE compatibility notes](source/docs/vise.md), [offline tests](source/README.md) and [contribution guide](source/CONTRIBUTING.md).
 
 ## 致谢
 

@@ -1,0 +1,12 @@
+bin/
+build/
+obj/
+.vs/
+__pycache__/
+*.log
+*.dmp
+*.zip
+*.exe
+*.dll
+.env
+.env.*
